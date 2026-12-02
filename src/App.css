@@ -1,0 +1,2 @@
+.prog-bg   { background: #d4e8d4; border-radius: 100px; overflow: hidden; }
+.prog-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--green-mid), var(--green-lime)); transition: width 1s cubic-bezier(0.4,0,0.2,1); }
